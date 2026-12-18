@@ -1,9 +1,9 @@
-import Routing from "@/components/routing/page";
+import Auth from "@/components/auth/page"
 
 const page = () => {
   return (
     <div>
-      <Routing />
+      <Auth />
     </div>
   );
 };
