@@ -9,3 +9,8 @@ export async function saveToken(token: string) {
     path: "/",
   });
 }
+
+export async function DeleteToken() {
+  const cookiesStore = await cookies();
+  cookiesStore.delete("token");
+}
